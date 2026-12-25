@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Movies - FrameFlow</title>
+
+    <link rel="icon" type="image/svg+xml" href="logo-icon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/explore.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="container navbar-inner">
+
+                <a href="index.html" class="logo">
+                    <img src="logo-icon.svg" alt="FrameFlow Logo"
+                         class="logo-icon" width="38" height="38">
+
+                    <span class="logo-text">
+                        FRAME <span class="logo-accent">FLOW</span>
+                    </span>
+                </a>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="explore.html" class="nav-link active">Explore</a></li>
+                    <li><a href="genres.html" class="nav-link">Genres</a></li>
+
+                    <li>
+                        <a href="favorites.html" class="nav-link">
+                            Favorites
+                            <span class="fav-count" id="fav-count">0</span>
+                        </a>
+                    </li>
+                     <li><a href="watchlist.html" class="nav-link">Watchlist</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="explore-page">
+
+        <section class="explore-hero">
+            <div class="explore-heading">
+                <span class="explore-eyebrow">DISCOVER YOUR NEXT FAVORITE</span>
+
+                <h1>Explore Movies</h1>
+
+                <p>
+                    Search, discover and find movies worth watching.
+                    Explore our collection and choose your next movie.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- SEARCH AND FILTERS -->
+        <section class="explore-content">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">MOVIE COLLECTION</span>
+                    <h2>Find Your Movie</h2>
+                </div>
+
+                <span id="movie-count" class="movie-count">0 Movies</span>
+            </div>
+
+
+            <div class="filter-panel">
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        id="movie-search"
+                        placeholder="Search movies, directors..."
+                        autocomplete="off"
+                    >
+                </div>
+
+
+                <div class="filter-controls">
+
+                    <select id="genre-filter">
+                        <option value="all">All Genres</option>
+                    </select>
+
+                    <select id="sort-filter">
+                        <option value="default">Sort By</option>
+                        <option value="rating">Highest Rating</option>
+                        <option value="year">Newest First</option>
+                        <option value="title">Title A-Z</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- GENRE BUTTONS -->
+            <div class="genre-buttons" id="genre-buttons">
+                <button class="genre-btn active" data-genre="all">
+                    All
+                </button>
+            </div>
+
+
+            <!-- MOVIES -->
+         <div class="movies-grid" id="movies-grid">
+</div>
+
+
+            <!-- EMPTY STATE -->
+            <div class="empty-state" id="empty-state" style="display: none;">
+                <div class="empty-icon">⌕</div>
+
+                <h2>No movies found</h2>
+
+                <p>
+                    We couldn't find any movies matching your search.
+                    Try another title or change your filters.
+                </p>
+
+                <button type="button" id="reset-filters" class="reset-btn">
+                    Reset Filters
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 FrameFlow – University project</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+   <script src="js/movies.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/main.js"></script>
+<script src="js/explore.js"></script>
+<script src="js/watchlist.js"></script>
+
+
+</body>
+</html>

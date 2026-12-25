@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - FrameFlow</title>
+
+    <link rel="icon" type="image/svg+xml" href="logo-icon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/explore.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="container navbar-inner">
+
+                <a href="index.html" class="logo">
+                    <img src="logo-icon.svg"
+                         alt="FrameFlow Logo"
+                         class="logo-icon"
+                         width="38"
+                         height="38">
+
+                    <span class="logo-text">
+                        FRAME <span class="logo-accent">FLOW</span>
+                    </span>
+                </a>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="explore.html" class="nav-link">Explore</a></li>
+                    <li><a href="genres.html" class="nav-link">Genres</a></li>
+
+                    <li>
+                        <a href="favorites.html" class="nav-link">
+                            Favorites
+                            <span class="fav-count" id="fav-count">0</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="watchlist.html" class="nav-link">Watchlist</a>
+                    </li>
+
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="explore-page">
+
+        <!-- HERO SECTION -->
+        <section class="explore-hero">
+            <div class="explore-heading">
+
+                <span class="explore-eyebrow">GET IN TOUCH</span>
+
+                <h1>Contact Us</h1>
+
+                <p>
+                    Have a question, suggestion or feedback?
+                    We'd love to hear from you.
+                    Send us a message and let us know your thoughts.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="explore-content contact-content">
+
+            <!-- LEFT SIDE -->
+            <div class="contact-info">
+
+                <span class="section-eyebrow">WE ARE HERE TO HELP</span>
+
+                <h2>Let's Talk Movies</h2>
+
+                <p>
+                    At FrameFlow, we value your opinion.
+                    If you have questions, ideas or suggestions
+                    about our platform, feel free to contact us.
+                </p>
+
+                <div class="contact-detail">
+                    <span class="contact-icon">✉</span>
+
+                    <div>
+                        <h3>Email</h3>
+                        <p>support@frameflow.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span class="contact-icon">🎬</span>
+
+                    <div>
+                        <h3>FrameFlow</h3>
+                        <p>Discover. Explore. Enjoy.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE - FORM -->
+            <div class="contact-form-container">
+
+                <span class="section-eyebrow">SEND A MESSAGE</span>
+
+                <h2>Get In Touch</h2>
+
+                <form id="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your full name"
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="text"
+                            id="email"
+                            placeholder="Enter your email address"
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            placeholder="What is your message about?"
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                        ></textarea>
+                    </div>
+
+
+                    <button type="submit" class="contact-submit">
+                        Send Message
+                    </button>
+
+                    <p id="form-feedback"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 FrameFlow – University project</p>
+    </footer>
+
+
+    <!-- JQUERY -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/contact.js"></script>
+
+</body>
+</html>

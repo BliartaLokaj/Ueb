@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Watchlist - FrameFlow</title>
+
+    <link rel="icon" type="image/svg+xml" href="logo-icon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/explore.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="container navbar-inner">
+
+                <a href="index.html" class="logo">
+                    <img src="logo-icon.svg"
+                         alt="FrameFlow Logo"
+                         class="logo-icon"
+                         width="38"
+                         height="38">
+
+                    <span class="logo-text">
+                        FRAME <span class="logo-accent">FLOW</span>
+                    </span>
+                </a>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="explore.html" class="nav-link">Explore</a></li>
+                    <li><a href="genres.html" class="nav-link">Genres</a></li>
+
+                    <li>
+                        <a href="favorites.html" class="nav-link">
+                            Favorites
+                            <span class="fav-count" id="fav-count">0</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="watchlist.html" class="nav-link active">
+                            Watchlist
+                        </a>
+                    </li>
+
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="explore-page">
+
+        <!-- WATCHLIST HERO -->
+        <section class="explore-hero">
+            <div class="explore-heading">
+                <span class="explore-eyebrow">YOUR PERSONAL COLLECTION</span>
+
+                <h1>My Watchlist</h1>
+
+                <p>
+                    Keep track of the movies you want to watch.
+                    Your saved movies are collected here.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- WATCHLIST CONTENT -->
+        <section class="explore-content">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">SAVED MOVIES</span>
+                    <h2>Movies to Watch</h2>
+                </div>
+
+                <span id="watchlist-count" class="movie-count">0 Movies</span>
+            </div>
+
+            <div class="movies-grid" id="watchlist-grid">
+            </div>
+
+            <!-- EMPTY STATE -->
+            <div class="empty-state" id="watchlist-empty">
+                <div class="empty-icon">♡</div>
+
+                <h2>Your Watchlist is Empty</h2>
+
+                <p>
+                    You haven't added any movies to your watchlist yet.
+                    Explore our collection and save the movies you want to watch.
+                </p>
+
+                <a href="explore.html" class="reset-btn">
+                    Explore Movies
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 FrameFlow – University project</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/movies.js"></script>
+    <script src="js/cards.js"></script>
+    <script src="js/favorites.js"></script>
+    <script src="js/watchlist.js"></script>
+
+</body>
+</html>
